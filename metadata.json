@@ -1,0 +1,6 @@
+{
+  "name": "Expense Tracker",
+  "description": "Track your monthly expenses, set custom category labels, and visualize your spending with beautiful charts.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
